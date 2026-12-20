@@ -1,0 +1,92 @@
+:root {
+  --ifm-color-primary: #c4221a;
+  --ifm-color-primary-dark: #b01f17;
+  --ifm-color-primary-darker: #a61d16;
+  --ifm-color-primary-darkest: #891812;
+  --ifm-color-primary-light: #d8251d;
+  --ifm-color-primary-lighter: #df2a21;
+  --ifm-color-primary-lightest: #e4463e;
+  --ifm-background-color: #f4f2ec;
+  --ifm-navbar-background-color: #eae8e0;
+  --ifm-footer-background-color: #eae8e0;
+  --ifm-global-radius: 0;
+  --ifm-code-border-radius: 0;
+  --ifm-heading-font-family: Consolas, 'Cascadia Mono', Menlo, monospace;
+}
+
+html[data-theme='dark'] {
+  --ifm-color-primary: #ff5a50;
+  --ifm-color-primary-dark: #ff3c30;
+  --ifm-color-primary-darker: #ff2d20;
+  --ifm-color-primary-darkest: #ee0f02;
+  --ifm-color-primary-light: #ff7870;
+  --ifm-color-primary-lighter: #ff8780;
+  --ifm-color-primary-lightest: #ffb4b0;
+  --ifm-background-color: #0c0c10;
+  --ifm-background-surface-color: #13131a;
+  --ifm-navbar-background-color: #13131a;
+  --ifm-footer-background-color: #13131a;
+  --ifm-font-color-base: #eae8e0;
+  --ifm-heading-color: #eae8e0;
+}
+
+.navbar {
+  border-bottom: 2px solid #e0281e;
+  box-shadow: none;
+}
+
+.home {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.home__logo {
+  width: 260px;
+  margin-bottom: 1rem;
+}
+
+.home__button {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 1rem 1.5rem;
+  border: 2px solid #e0281e;
+  color: var(--ifm-font-color-base);
+  text-align: left;
+}
+
+.home__button:hover {
+  background-color: #e0281e;
+  color: #fff;
+  text-decoration: none;
+}
+
+.home__button img {
+  width: 48px;
+  image-rendering: pixelated;
+}
+
+.home__button strong,
+.home__button small {
+  display: block;
+}
+
+.home__button strong {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.25rem;
+}
+
+.navbar__title,
+.menu {
+  font-family: var(--ifm-heading-font-family);
+}
+
+.menu__link--active {
+  border-left: 3px solid #e0281e;
+}
